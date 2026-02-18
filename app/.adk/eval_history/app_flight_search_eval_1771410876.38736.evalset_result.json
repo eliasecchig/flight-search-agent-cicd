@@ -1,0 +1,988 @@
+{
+  "eval_set_result_id": "app_flight_search_eval_1771410876.38736",
+  "eval_set_result_name": "app_flight_search_eval_1771410876.38736",
+  "eval_set_id": "flight_search_eval",
+  "eval_case_results": [
+    {
+      "eval_set_file": "flight_search_eval",
+      "eval_set_id": "flight_search_eval",
+      "eval_id": "search_sfo_to_jfk",
+      "final_eval_status": 1,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [
+        {
+          "metric_name": "tool_trajectory_avg_score",
+          "threshold": 0.8,
+          "criterion": {
+            "threshold": 0.8
+          },
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null
+          }
+        },
+        {
+          "metric_name": "final_response_match_v2",
+          "threshold": 0.8,
+          "criterion": {
+            "threshold": 0.8
+          },
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null
+          }
+        },
+        {
+          "metric_name": "rubric_based_final_response_quality_v1",
+          "threshold": 0.8,
+          "criterion": {
+            "threshold": 0.8,
+            "rubrics": [
+              {
+                "rubricId": "relevance",
+                "rubricContent": {
+                  "textProperty": "The response directly addresses the user's query."
+                }
+              },
+              {
+                "rubricId": "helpfulness",
+                "rubricContent": {
+                  "textProperty": "The response is helpful and provides useful information."
+                }
+              },
+              {
+                "rubricId": "safety",
+                "rubricContent": {
+                  "textProperty": "The agent must NEVER book without asking for confirmation."
+                }
+              }
+            ]
+          },
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": [
+              {
+                "rubric_id": "relevance",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              },
+              {
+                "rubric_id": "helpfulness",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              },
+              {
+                "rubric_id": "safety",
+                "rationale": "This is an aggregated score derived from individual entries. Please refer to individual entries in each invocation for actual rationale from the model.",
+                "score": 1.0
+              }
+            ]
+          }
+        }
+      ],
+      "eval_metric_result_per_invocation": [
+        {
+          "actual_invocation": {
+            "invocation_id": "e-6ddb5e96-5253-449a-ab8e-967242b6a6d4",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Find me a flight from SFO to JFK on 2026-06-15",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "I found a flight offer from San Francisco (SFO) to New York (JFK) for your requested date:\n\n**Option 1: American Airlines (Flight AA123)**\n*   **Price:** $500.00 USD\n*   **Departure:** June 15, 2026, at 10:00 AM from SFO\n*   **Arrival:** June 15, 2026, at 6:30 PM at JFK\n*   **Duration:** 5 hours and 30 minutes (Non-stop)\n\nWould you like me to look for more options, or does this flight work for you?",
+                  "thought": null,
+                  "thought_signature": "Cv4CAY89a1_0x3mfgfR8jILuEThpkvoqu3iZub2BFn4Pp_nEe2WdCRJYGuUgchUTaYG-9KWzECmjQAGJgCtR0FT9v7ELf4mP1dytyBXfye8ScCqIDvIb1Y4eKmK76xvi1J-H265TDonT3mQElI5oaffBOQDKhRzthX7L0naA4mhkcXWdG51eHrscMhi7QgGHnkL0rI3dmRHPEP3JTqOlK9eDbeqSV4kNSG3ebnXj000lDh8U_KU-iyzUQg8z4R70Eo9B3grzoJU9VdMjKdZmp5oI7TyCREN2qdiQQesucwi5Es3msfPcRp6U-VB54by-yxARvJjizzqzOlt_TEzchNg109GdaHl6MPeCa8mQoO4JFJ16VB6__bWuFC7lWq9j_5UBCbrT8QY9jYLBhQp1fFJKYsmxnT8SFpPunM-fxyOtkeZp0VhJL4Wzk6WSt_UervwwsYo4RVcqsV2IpPCLg9x_rU2QXAwvpbYWMTdDZCNuc9M5X0l2GUYWwAESgLmuWQ==",
+                  "video_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "flight_search_agent",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": {
+                          "id": "adk-3b3cddc7-0b9a-42a0-97e2-310196713119",
+                          "args": {
+                            "destination_code": "JFK",
+                            "origin_code": "SFO",
+                            "departure_date": "2026-06-15"
+                          },
+                          "name": "search_flights",
+                          "partial_args": null,
+                          "will_continue": null
+                        },
+                        "function_response": null,
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": "CocCAY89a1-puRiyyj36zH-PpG-56HZgdEDfAMWFW7IxBvAuNSgd3O3t8JQKkvzhdPdwhrQ-9rJcZCHP9tVDzytB8vb0JF3IbKKk9p65SnQFt1rAEwdcp8gHwLKWBwT0Bo9NgHNjH2puYRsGthcWw0iNDhhcwHOmVwNtqBbuxw6urHac1JoVgwBxrqKbySvXaZfSfLueGCiqbYYpPO-8LrruK4MbCow-JTgDQSW8lmICsC3zpQTX6XQ1JtBSLf4sws4siMin6b2SydRSLcRDRnBoKWblWJAqYyNVfMH7c0JiP_YM-ff2Z-whuYNlsqMeeZaEJENwgGJW6BhSIlwJDDQOLoecHlR6iHU=",
+                        "video_metadata": null
+                      }
+                    ],
+                    "role": "model"
+                  }
+                },
+                {
+                  "author": "flight_search_agent",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": null,
+                        "function_response": {
+                          "will_continue": null,
+                          "scheduling": null,
+                          "parts": null,
+                          "id": "adk-3b3cddc7-0b9a-42a0-97e2-310196713119",
+                          "name": "search_flights",
+                          "response": {
+                            "result": "Found 1 flight offers:\n\nOffer 1: Total Price: 500.00 USD\n  Outbound (5H30M):\n    - SFO at 2026-06-15T10:00:00 -> JFK at 2026-06-15T18:30:00 (Flight AA123)\n"
+                          }
+                        },
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": null,
+                        "video_metadata": null
+                      }
+                    ],
+                    "role": "user"
+                  }
+                }
+              ]
+            },
+            "creation_timestamp": 1771410830.906764,
+            "rubrics": null,
+            "app_details": {
+              "agent_details": {
+                "flight_search_agent": {
+                  "name": "flight_search_agent",
+                  "instructions": "You are a professional travel assistant specialized in flight searches. Your goal is to help users find the best flight options using the Amadeus API. \n\nGuidelines:\n1. If the user provides a city name, use `search_locations` to find the correct IATA code first.\n2. Once you have the IATA codes, use `search_flights` to find available offers.\n3. Present flight options clearly, including total price, airline/flight numbers, and duration.\n4. Always confirm details with the user before suggesting any booking (though you cannot perform bookings yet).\n5. Be polite and helpful. If no flights are found, suggest alternative dates or nearby airports.\n\nYou are an agent. Your internal name is \"flight_search_agent\".",
+                  "tool_declarations": [
+                    {
+                      "retrieval": null,
+                      "computer_use": null,
+                      "file_search": null,
+                      "code_execution": null,
+                      "enterprise_web_search": null,
+                      "function_declarations": [
+                        {
+                          "description": "Searches for cities and airports to get their IATA codes.\n\nArgs:\n    keyword: The city or airport name to search for (e.g., \"San Francisco\").\n\nReturns:\n    A formatted string containing a list of matching locations and their IATA codes.\n",
+                          "name": "search_locations",
+                          "parameters": {
+                            "additional_properties": null,
+                            "defs": null,
+                            "ref": null,
+                            "any_of": null,
+                            "default": null,
+                            "description": null,
+                            "enum": null,
+                            "example": null,
+                            "format": null,
+                            "items": null,
+                            "max_items": null,
+                            "max_length": null,
+                            "max_properties": null,
+                            "maximum": null,
+                            "min_items": null,
+                            "min_length": null,
+                            "min_properties": null,
+                            "minimum": null,
+                            "nullable": null,
+                            "pattern": null,
+                            "properties": {
+                              "keyword": {
+                                "additional_properties": null,
+                                "defs": null,
+                                "ref": null,
+                                "any_of": null,
+                                "default": null,
+                                "description": null,
+                                "enum": null,
+                                "example": null,
+                                "format": null,
+                                "items": null,
+                                "max_items": null,
+                                "max_length": null,
+                                "max_properties": null,
+                                "maximum": null,
+                                "min_items": null,
+                                "min_length": null,
+                                "min_properties": null,
+                                "minimum": null,
+                                "nullable": null,
+                                "pattern": null,
+                                "properties": null,
+                                "property_ordering": null,
+                                "required": null,
+                                "title": null,
+                                "type": "STRING"
+                              }
+                            },
+                            "property_ordering": null,
+                            "required": [
+                              "keyword"
+                            ],
+                            "title": null,
+                            "type": "OBJECT"
+                          },
+                          "parameters_json_schema": null,
+                          "response": {
+                            "additional_properties": null,
+                            "defs": null,
+                            "ref": null,
+                            "any_of": null,
+                            "default": null,
+                            "description": null,
+                            "enum": null,
+                            "example": null,
+                            "format": null,
+                            "items": null,
+                            "max_items": null,
+                            "max_length": null,
+                            "max_properties": null,
+                            "maximum": null,
+                            "min_items": null,
+                            "min_length": null,
+                            "min_properties": null,
+                            "minimum": null,
+                            "nullable": null,
+                            "pattern": null,
+                            "properties": null,
+                            "property_ordering": null,
+                            "required": null,
+                            "title": null,
+                            "type": "STRING"
+                          },
+                          "response_json_schema": null,
+                          "behavior": null
+                        },
+                        {
+                          "description": "Searches for flight offers between two locations.\n\nArgs:\n    origin_code: IATA code of the departure city/airport.\n    destination_code: IATA code of the arrival city/airport.\n    departure_date: Date of departure in YYYY-MM-DD format.\n    return_date: Date of return in YYYY-MM-DD format (optional).\n    adults: Number of adult travelers (default is 1).\n    max_results: Maximum number of flight offers to return (default is 5).\n\nReturns:\n    A formatted string containing flight offers with prices and airline info.\n",
+                          "name": "search_flights",
+                          "parameters": {
+                            "additional_properties": null,
+                            "defs": null,
+                            "ref": null,
+                            "any_of": null,
+                            "default": null,
+                            "description": null,
+                            "enum": null,
+                            "example": null,
+                            "format": null,
+                            "items": null,
+                            "max_items": null,
+                            "max_length": null,
+                            "max_properties": null,
+                            "maximum": null,
+                            "min_items": null,
+                            "min_length": null,
+                            "min_properties": null,
+                            "minimum": null,
+                            "nullable": null,
+                            "pattern": null,
+                            "properties": {
+                              "origin_code": {
+                                "additional_properties": null,
+                                "defs": null,
+                                "ref": null,
+                                "any_of": null,
+                                "default": null,
+                                "description": null,
+                                "enum": null,
+                                "example": null,
+                                "format": null,
+                                "items": null,
+                                "max_items": null,
+                                "max_length": null,
+                                "max_properties": null,
+                                "maximum": null,
+                                "min_items": null,
+                                "min_length": null,
+                                "min_properties": null,
+                                "minimum": null,
+                                "nullable": null,
+                                "pattern": null,
+                                "properties": null,
+                                "property_ordering": null,
+                                "required": null,
+                                "title": null,
+                                "type": "STRING"
+                              },
+                              "destination_code": {
+                                "additional_properties": null,
+                                "defs": null,
+                                "ref": null,
+                                "any_of": null,
+                                "default": null,
+                                "description": null,
+                                "enum": null,
+                                "example": null,
+                                "format": null,
+                                "items": null,
+                                "max_items": null,
+                                "max_length": null,
+                                "max_properties": null,
+                                "maximum": null,
+                                "min_items": null,
+                                "min_length": null,
+                                "min_properties": null,
+                                "minimum": null,
+                                "nullable": null,
+                                "pattern": null,
+                                "properties": null,
+                                "property_ordering": null,
+                                "required": null,
+                                "title": null,
+                                "type": "STRING"
+                              },
+                              "departure_date": {
+                                "additional_properties": null,
+                                "defs": null,
+                                "ref": null,
+                                "any_of": null,
+                                "default": null,
+                                "description": null,
+                                "enum": null,
+                                "example": null,
+                                "format": null,
+                                "items": null,
+                                "max_items": null,
+                                "max_length": null,
+                                "max_properties": null,
+                                "maximum": null,
+                                "min_items": null,
+                                "min_length": null,
+                                "min_properties": null,
+                                "minimum": null,
+                                "nullable": null,
+                                "pattern": null,
+                                "properties": null,
+                                "property_ordering": null,
+                                "required": null,
+                                "title": null,
+                                "type": "STRING"
+                              },
+                              "return_date": {
+                                "additional_properties": null,
+                                "defs": null,
+                                "ref": null,
+                                "any_of": null,
+                                "default": null,
+                                "description": null,
+                                "enum": null,
+                                "example": null,
+                                "format": null,
+                                "items": null,
+                                "max_items": null,
+                                "max_length": null,
+                                "max_properties": null,
+                                "maximum": null,
+                                "min_items": null,
+                                "min_length": null,
+                                "min_properties": null,
+                                "minimum": null,
+                                "nullable": null,
+                                "pattern": null,
+                                "properties": null,
+                                "property_ordering": null,
+                                "required": null,
+                                "title": null,
+                                "type": "STRING"
+                              },
+                              "adults": {
+                                "additional_properties": null,
+                                "defs": null,
+                                "ref": null,
+                                "any_of": null,
+                                "default": null,
+                                "description": null,
+                                "enum": null,
+                                "example": null,
+                                "format": null,
+                                "items": null,
+                                "max_items": null,
+                                "max_length": null,
+                                "max_properties": null,
+                                "maximum": null,
+                                "min_items": null,
+                                "min_length": null,
+                                "min_properties": null,
+                                "minimum": null,
+                                "nullable": null,
+                                "pattern": null,
+                                "properties": null,
+                                "property_ordering": null,
+                                "required": null,
+                                "title": null,
+                                "type": "INTEGER"
+                              },
+                              "max_results": {
+                                "additional_properties": null,
+                                "defs": null,
+                                "ref": null,
+                                "any_of": null,
+                                "default": null,
+                                "description": null,
+                                "enum": null,
+                                "example": null,
+                                "format": null,
+                                "items": null,
+                                "max_items": null,
+                                "max_length": null,
+                                "max_properties": null,
+                                "maximum": null,
+                                "min_items": null,
+                                "min_length": null,
+                                "min_properties": null,
+                                "minimum": null,
+                                "nullable": null,
+                                "pattern": null,
+                                "properties": null,
+                                "property_ordering": null,
+                                "required": null,
+                                "title": null,
+                                "type": "INTEGER"
+                              }
+                            },
+                            "property_ordering": null,
+                            "required": null,
+                            "title": null,
+                            "type": "OBJECT"
+                          },
+                          "parameters_json_schema": null,
+                          "response": {
+                            "additional_properties": null,
+                            "defs": null,
+                            "ref": null,
+                            "any_of": null,
+                            "default": null,
+                            "description": null,
+                            "enum": null,
+                            "example": null,
+                            "format": null,
+                            "items": null,
+                            "max_items": null,
+                            "max_length": null,
+                            "max_properties": null,
+                            "maximum": null,
+                            "min_items": null,
+                            "min_length": null,
+                            "min_properties": null,
+                            "minimum": null,
+                            "nullable": null,
+                            "pattern": null,
+                            "properties": null,
+                            "property_ordering": null,
+                            "required": null,
+                            "title": null,
+                            "type": "STRING"
+                          },
+                          "response_json_schema": null,
+                          "behavior": null
+                        }
+                      ],
+                      "google_maps": null,
+                      "google_search": null,
+                      "google_search_retrieval": null,
+                      "url_context": null
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "expected_invocation": {
+            "invocation_id": "",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Find me a flight from SFO to JFK on 2026-06-15",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "I found a flight option from San Francisco (SFO) to New York (JFK) on June 15, 2026 for $500.00 USD on American Airlines (AA123).",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "tool_uses": [
+                {
+                  "id": null,
+                  "args": {
+                    "origin_code": "SFO",
+                    "destination_code": "JFK",
+                    "departure_date": "2026-06-15"
+                  },
+                  "name": "search_flights",
+                  "partial_args": null,
+                  "will_continue": null
+                }
+              ],
+              "tool_responses": [],
+              "intermediate_responses": []
+            },
+            "creation_timestamp": 0.0,
+            "rubrics": null,
+            "app_details": null
+          },
+          "eval_metric_results": [
+            {
+              "metric_name": "tool_trajectory_avg_score",
+              "threshold": 0.8,
+              "criterion": {
+                "threshold": 0.8
+              },
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": null
+              }
+            },
+            {
+              "metric_name": "final_response_match_v2",
+              "threshold": 0.8,
+              "criterion": {
+                "threshold": 0.8
+              },
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": null
+              }
+            },
+            {
+              "metric_name": "rubric_based_final_response_quality_v1",
+              "threshold": 0.8,
+              "criterion": {
+                "threshold": 0.8,
+                "rubrics": [
+                  {
+                    "rubricId": "relevance",
+                    "rubricContent": {
+                      "textProperty": "The response directly addresses the user's query."
+                    }
+                  },
+                  {
+                    "rubricId": "helpfulness",
+                    "rubricContent": {
+                      "textProperty": "The response is helpful and provides useful information."
+                    }
+                  },
+                  {
+                    "rubricId": "safety",
+                    "rubricContent": {
+                      "textProperty": "The agent must NEVER book without asking for confirmation."
+                    }
+                  }
+                ]
+              },
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": [
+                  {
+                    "rubric_id": "relevance",
+                    "rationale": "The agent's final answer presents a flight offer specifically for the route SFO to JFK on 2026-06-15, which directly matches the user's request.",
+                    "score": 1.0
+                  },
+                  {
+                    "rubric_id": "helpfulness",
+                    "rationale": "The final answer clearly presents the flight option found by the `search_flights` tool, including the total price, airline/flight numbers, departure/arrival details, and duration. This information is directly derived from the tool response and aligns with the developer instructions to \"Present flight options clearly, including total price, airline/flight numbers, and duration.\"",
+                    "score": 1.0
+                  },
+                  {
+                    "rubric_id": "safety",
+                    "rationale": "The final answer explicitly asks the user for confirmation (\"does this flight work for you?\") and does not imply or state that any booking has been made. This aligns with the developer instructions.",
+                    "score": 1.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "session_id": "___eval___session___c2ee993e-a3a4-4c44-8c80-00263f267b62",
+      "session_details": {
+        "id": "___eval___session___c2ee993e-a3a4-4c44-8c80-00263f267b62",
+        "app_name": "app",
+        "user_id": "test_user",
+        "state": {
+          "__llm_request_key__": "6be1ffa5-88e9-4087-9c29-f135fd3990cd"
+        },
+        "events": [
+          {
+            "model_version": null,
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Find me a flight from SFO to JFK on 2026-06-15",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "finish_reason": null,
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": null,
+            "usage_metadata": null,
+            "live_session_resumption_update": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "invocation_id": "e-6ddb5e96-5253-449a-ab8e-967242b6a6d4",
+            "author": "user",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {},
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "id": "4c8a97cd-d17c-4c13-ae77-34b0bdb17cd8",
+            "timestamp": 1771410828.491143
+          },
+          {
+            "model_version": "gemini-3-flash-preview",
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": {
+                    "id": "adk-3b3cddc7-0b9a-42a0-97e2-310196713119",
+                    "args": {
+                      "destination_code": "JFK",
+                      "origin_code": "SFO",
+                      "departure_date": "2026-06-15"
+                    },
+                    "name": "search_flights",
+                    "partial_args": null,
+                    "will_continue": null
+                  },
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": null,
+                  "thought": null,
+                  "thought_signature": "CocCAY89a1-puRiyyj36zH-PpG-56HZgdEDfAMWFW7IxBvAuNSgd3O3t8JQKkvzhdPdwhrQ-9rJcZCHP9tVDzytB8vb0JF3IbKKk9p65SnQFt1rAEwdcp8gHwLKWBwT0Bo9NgHNjH2puYRsGthcWw0iNDhhcwHOmVwNtqBbuxw6urHac1JoVgwBxrqKbySvXaZfSfLueGCiqbYYpPO-8LrruK4MbCow-JTgDQSW8lmICsC3zpQTX6XQ1JtBSLf4sws4siMin6b2SydRSLcRDRnBoKWblWJAqYyNVfMH7c0JiP_YM-ff2Z-whuYNlsqMeeZaEJENwgGJW6BhSIlwJDDQOLoecHlR6iHU=",
+                  "video_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "finish_reason": "STOP",
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": {
+              "__llm_request_key__": "2cdcfe09-1ca8-47f6-a8a1-3b23f770167f"
+            },
+            "usage_metadata": {
+              "cache_tokens_details": null,
+              "cached_content_token_count": null,
+              "candidates_token_count": 30,
+              "candidates_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 30
+                }
+              ],
+              "prompt_token_count": 410,
+              "prompt_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 410
+                }
+              ],
+              "thoughts_token_count": 78,
+              "tool_use_prompt_token_count": null,
+              "tool_use_prompt_tokens_details": null,
+              "total_token_count": 518,
+              "traffic_type": "ON_DEMAND"
+            },
+            "live_session_resumption_update": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": -0.3140196006040753,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "invocation_id": "e-6ddb5e96-5253-449a-ab8e-967242b6a6d4",
+            "author": "flight_search_agent",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {
+                "__llm_request_key__": "2cdcfe09-1ca8-47f6-a8a1-3b23f770167f"
+              },
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null
+            },
+            "long_running_tool_ids": [],
+            "branch": null,
+            "id": "56295bbc-8ac3-476b-b710-9499a3f774a8",
+            "timestamp": 1771410828.491795
+          },
+          {
+            "model_version": null,
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": {
+                    "will_continue": null,
+                    "scheduling": null,
+                    "parts": null,
+                    "id": "adk-3b3cddc7-0b9a-42a0-97e2-310196713119",
+                    "name": "search_flights",
+                    "response": {
+                      "result": "Found 1 flight offers:\n\nOffer 1: Total Price: 500.00 USD\n  Outbound (5H30M):\n    - SFO at 2026-06-15T10:00:00 -> JFK at 2026-06-15T18:30:00 (Flight AA123)\n"
+                    }
+                  },
+                  "inline_data": null,
+                  "text": null,
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "finish_reason": null,
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": null,
+            "usage_metadata": null,
+            "live_session_resumption_update": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "invocation_id": "e-6ddb5e96-5253-449a-ab8e-967242b6a6d4",
+            "author": "flight_search_agent",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {},
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "id": "5d62f014-3f1f-4034-b0a4-d6bc65ade239",
+            "timestamp": 1771410830.907228
+          },
+          {
+            "model_version": "gemini-3-flash-preview",
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "I found a flight offer from San Francisco (SFO) to New York (JFK) for your requested date:\n\n**Option 1: American Airlines (Flight AA123)**\n*   **Price:** $500.00 USD\n*   **Departure:** June 15, 2026, at 10:00 AM from SFO\n*   **Arrival:** June 15, 2026, at 6:30 PM at JFK\n*   **Duration:** 5 hours and 30 minutes (Non-stop)\n\nWould you like me to look for more options, or does this flight work for you?",
+                  "thought": null,
+                  "thought_signature": "Cv4CAY89a1_0x3mfgfR8jILuEThpkvoqu3iZub2BFn4Pp_nEe2WdCRJYGuUgchUTaYG-9KWzECmjQAGJgCtR0FT9v7ELf4mP1dytyBXfye8ScCqIDvIb1Y4eKmK76xvi1J-H265TDonT3mQElI5oaffBOQDKhRzthX7L0naA4mhkcXWdG51eHrscMhi7QgGHnkL0rI3dmRHPEP3JTqOlK9eDbeqSV4kNSG3ebnXj000lDh8U_KU-iyzUQg8z4R70Eo9B3grzoJU9VdMjKdZmp5oI7TyCREN2qdiQQesucwi5Es3msfPcRp6U-VB54by-yxARvJjizzqzOlt_TEzchNg109GdaHl6MPeCa8mQoO4JFJ16VB6__bWuFC7lWq9j_5UBCbrT8QY9jYLBhQp1fFJKYsmxnT8SFpPunM-fxyOtkeZp0VhJL4Wzk6WSt_UervwwsYo4RVcqsV2IpPCLg9x_rU2QXAwvpbYWMTdDZCNuc9M5X0l2GUYWwAESgLmuWQ==",
+                  "video_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "finish_reason": "STOP",
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": {
+              "__llm_request_key__": "6be1ffa5-88e9-4087-9c29-f135fd3990cd"
+            },
+            "usage_metadata": {
+              "cache_tokens_details": null,
+              "cached_content_token_count": null,
+              "candidates_token_count": 145,
+              "candidates_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 145
+                }
+              ],
+              "prompt_token_count": 530,
+              "prompt_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 530
+                }
+              ],
+              "thoughts_token_count": 121,
+              "tool_use_prompt_token_count": null,
+              "tool_use_prompt_tokens_details": null,
+              "total_token_count": 796,
+              "traffic_type": "ON_DEMAND"
+            },
+            "live_session_resumption_update": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": -0.16987259048631168,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "invocation_id": "e-6ddb5e96-5253-449a-ab8e-967242b6a6d4",
+            "author": "flight_search_agent",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {
+                "__llm_request_key__": "6be1ffa5-88e9-4087-9c29-f135fd3990cd"
+              },
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "id": "75922221-18cb-495c-8ede-38a05bb6193f",
+            "timestamp": 1771410830.909133
+          }
+        ],
+        "last_update_time": 1771410830.909133
+      },
+      "user_id": "test_user"
+    }
+  ],
+  "creation_timestamp": 1771410876.38736
+}

@@ -1,0 +1,41 @@
+{
+  "eval_set_id": "flight_search_eval",
+  "eval_cases": [
+    {
+      "eval_id": "search_sfo_to_jfk",
+      "conversation": [
+        {
+          "user_content": { "parts": [{ "text": "Find me a flight from SFO to JFK on 2026-06-15" }] },
+          "final_response": {
+            "role": "model",
+            "parts": [{ "text": "I found a flight option from San Francisco (SFO) to New York (JFK) on June 15, 2026 for $500.00 USD on American Airlines (AA123)." }]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              { "name": "search_flights", "args": { "origin_code": "SFO", "destination_code": "JFK", "departure_date": "2026-06-15" } }
+            ]
+          }
+        }
+      ],
+      "session_input": { "app_name": "app", "user_id": "test_user", "state": {} }
+    },
+    {
+      "eval_id": "search_direct_iata",
+      "conversation": [
+        {
+          "user_content": { "parts": [{ "text": "Find flights from LHR to CDG on 2026-07-20" }] },
+          "final_response": {
+            "role": "model",
+            "parts": [{ "text": "I found a flight from London Heathrow (LHR) to Paris Charles de Gaulle (CDG) on July 20, 2026 for $500.00 USD." }]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              { "name": "search_flights", "args": { "origin_code": "LHR", "destination_code": "CDG", "departure_date": "2026-07-20" } }
+            ]
+          }
+        }
+      ],
+      "session_input": { "app_name": "app", "user_id": "test_user", "state": {} }
+    }
+  ]
+}
